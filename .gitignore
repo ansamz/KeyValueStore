@@ -1,0 +1,26 @@
+# Compiled output
+bin/
+*.o
+*.out
+*.exe
+
+# Build artifacts
+*.d
+*.dSYM/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Valgrind & debug
+vgcore.*
+core
+core.*
+
+# OS files
+Thumbs.db
+.DS_Store
